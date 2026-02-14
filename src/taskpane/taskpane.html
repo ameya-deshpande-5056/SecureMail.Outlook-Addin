@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+  <title>SecureMail</title>
+
+  <!-- Office JavaScript API -->
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+
+  <!-- Fluent UI (Microsoft's official UI kit) -->
+  <link rel="stylesheet"
+    href="https://static2.sharepointonline.com/files/fabric/office-ui-fabric-core/9.6.1/css/fabric.min.css" />
+
+  <link rel="stylesheet" href="taskpane.css" />
+</head>
+
+<body>
+  <div id="toast-container"></div>
+  <div class="container">
+    <h1>SecureMail</h1>
+    <p>This add-in uses AI to detect phishing, spam, and malicious emails in real time.</p>
+
+    <button class="ms-Button ms-Button--primary" id="scanButton">
+      <span class="ms-Button-label">Scan This Email for Threats</span>
+    </button>
+
+    <button class="ms-Button ms-Button--secondary" id="reportButton">
+      <span class="ms-Button-label">Report This Email</span>
+    </button>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="taskpane.js"></script>
+</body>
+
+</html>
